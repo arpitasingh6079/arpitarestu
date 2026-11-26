@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AURELIA &mdash; An intimate fine dining destination celebrating fire-kissed seasonal gastronomy, artisanal tasting menus, and curated cellar pairings." />
+  <title>AURELIA | Fine Dining & Culinary Craft</title>
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Plus Jakarta Sans (Clean Modern Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="Aurelia Home">
+        <span class="logo-mark">&#10022;</span>
+        <div class="logo-text">
+          <span class="logo-title">AURELIA</span>
+          <span class="logo-sub">FINE DINING</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#welcome" class="nav-link">Philosophy</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#chef-special" class="nav-link">Chef's Table</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#reservation" class="btn btn-outline-gold btn-sm">Reserve Table</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-star">&#9733;&#9733;&#9733;</span>
+          <span>MICHELIN GUIDE 2026</span>
+          <span class="badge-dot">&bull;</span>
+          <span>TWO STARS</span>
+        </div>
+        <h1 class="hero-title">
+          Where Fire, Terroir & <br />
+          <span class="gold-gradient-text">Artistry Converge</span>
+        </h1>
+        <p class="hero-description">
+          An intimate sanctuary of modern gastronomy. Rooted in timeless European heritage, 
+          ignited by Japanese open-hearth embers, and harmonized with rare biodynamic vintages.
+        </p>
+        <div class="hero-actions">
+          <a href="#reservation" class="btn btn-primary">Book an Evening</a>
+          <a href="#menu" class="btn btn-secondary">Explore Menu</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-val">12</span>
+            <span class="metric-lbl">Course Grand Odyssey</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-val">1,800+</span>
+            <span class="metric-lbl">Cellar Labels</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-val">100%</span>
+            <span class="metric-lbl">Seasonal Biodynamic</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#welcome" class="scroll-down-indicator" aria-label="Scroll down">
+      <span class="mouse">
+        <span class="wheel"></span>
+      </span>
+      <span class="scroll-text">DISCOVER AURELIA</span>
+    </a>
+  </section>
+
+  <!-- ================= WELCOME / PHILOSOPHY ================= -->
+  <section class="welcome section" id="welcome">
+    <div class="container">
+      <div class="welcome-grid">
+        <div class="welcome-visuals">
+          <div class="image-wrapper main-img-wrap">
+            <img 
+              src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=800&q=80" 
+              alt="Executive Chef preparing delicate fine dining dish" 
+              class="welcome-img main-img"
+              loading="lazy"
+            />
+            <div class="img-badge-floating">
+              <span class="badge-title">Chef Laurent Vance</span>
+              <span class="badge-subtitle">Culinary Alchemist & Visionary</span>
+            </div>
+          </div>
+          <div class="image-wrapper secondary-img-wrap">
+            <img 
+              src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=600&q=80" 
+              alt="Hearth embers and culinary craft" 
+              class="welcome-img secondary-img"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="welcome-text">
+          <div class="section-tag">OUR CULINARY CREED</div>
+          <h2 class="section-heading">Gastronomy Revered As <br />A Living Meditation</h2>
+          <div class="gold-rule"></div>
+          <p class="lead-text">
+            "We do not manipulate nature; we awaken its hidden resonance through the raw dialogue of ember, stone, and time."
+          </p>
+          <p class="body-text">
+            At Aurelia, dining is designed not merely as nourishment, but as an awakening of the senses. 
+            Every morning begins with direct liaisons across heirloom micro-farms, artisan diver-scallop harvesters, 
+            and wild mushroom foragers from pristine Pacific coastline valleys.
+          </p>
+          <p class="body-text">
+            Our kitchen draws vitality from centuries-old Binchōtan white oak embers. Dishes evolve daily with the 
+            micro-seasons, accompanied by bespoke ceramic vessels sculpted exclusively for Aurelia by master potters of Kyoto.
+          </p>
+
+          <div class="philosophy-highlights">
+            <div class="phil-card">
+              <div class="phil-icon">🌿</div>
+              <div class="phil-info">
+                <h4>Heirloom Terroir</h4>
+                <p>Pure single-origin seasonal harvests within 80 miles.</p>
+              </div>
+            </div>
+            <div class="phil-card">
+              <div class="phil-icon">🔥</div>
+              <div class="phil-info">
+                <h4>Open Hearth Ember</h4>
+                <p>Gentle smoke nuances with Japanese white oak charcoal.</p>
+              </div>
+            </div>
+            <div class="phil-card">
+              <div class="phil-icon">🍷</div>
+              <div class="phil-info">
+                <h4>Living Sommelier Cellar</h4>
+                <p>Rare natural crus and biodynamic grower champagnes.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="chef-signature-box">
+            <div class="signature-text">Laurent Vance</div>
+            <span class="signature-role">Chef Proprietor & Maître Cuisinier</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MENU SECTION ================= -->
+  <section class="menu-section section" id="menu">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">CULINARY COMPOSITIONS</span>
+        <h2 class="section-heading">The Seasonal Repertoire</h2>
+        <div class="gold-rule center"></div>
+        <p class="section-subtitle">
+          Curated culinary movements celebrating the pinnacle of land and sea. 
+          Priced per guest with optional sommelier cellar pairing.
+        </p>
+
+        <!-- Menu Filter Tabs -->
+        <div class="menu-filter-nav">
+          <button class="filter-btn active" data-category="tasting">Grand Tasting</button>
+          <button class="filter-btn" data-category="starters">Préludes & Crudo</button>
+          <button class="filter-btn" data-category="mains">Hearth & Earth</button>
+          <button class="filter-btn" data-category="desserts">Desserts & Confections</button>
+          <button class="filter-btn" data-category="cellar">Reserve Pairings</button>
+        </div>
+      </div>
+
+      <!-- Menu Items Container -->
+      <div class="menu-cards-grid" id="menu-container">
+
+        <!-- Tasting Menu Item 1 -->
+        <div class="menu-card" data-category="tasting">
+          <div class="menu-card-header">
+            <div class="dish-title-group">
+              <h3 class="dish-name">Miyazaki A5 Wagyu Ribcap</h3>
+              <span class="dish-badge">Signature</span>
+            </div>
+            <span class="dish-price">$98</span>
+          </div>
+          <p class="dish-desc">
+            Seared over binchōtan hearth, black winter Périgord truffle jus, fermented sunchoke purée, and crisp sea water cress.
+          </p>
+          <div class="dish-meta">
+            <span class="tag">GF</span>
+            <span class="pairing">Pairing: 2018 Domaine Dujac Morey-Saint-Denis</span>
+          </div>
+        </div>
+
+        <!-- Tasting Menu Item 2 -->
+        <div class="menu-card" data-category="tasting">
+          <div class="menu-card-header">
+            <div class="dish-title-group">
+              <h3 class="dish-name">Hokkaido Scallop & Golden Osetra</h3>
+              <span class="dish-badge">Cellar Pick</span>
+            </div>
+            <span class="dish-price">$74</span>
+          </div>
+          <p class="dish-desc">
+            Hand-dived crudo, Meyer lemon dashi gelée, preserved finger lime caviar, sea grape blossoms, and cold-pressed shiso oil.
+          </p>
+          <div class="dish-meta">
+            <span class="tag">Pescetarian</span>
+            <span class="pairing">Pairing: 2015 Jacques Selosse Brut Initial Champagne</span>
+          </div>
+        </div>
+
+        <!-- Starters Item 1 -->
+        <div class="menu-card" data-category="starters">
+          <div class="menu-card-header">
+            <div class="dish-title-group">
+              <h3 class="dish-name">Charred Hamachi & Smoked Ponzu</h3>
+            </div>
+            <span class="dish-price">$38</span>
+          </div>
+          <p class="dish-desc">
+            Yellowtail quick-torched with smoking cedar needle embers, pickled heirloom radish, Granny Smith apple pearls, smoked salt.
+          </p>
+          <div class="dish-meta">
+            <span class="tag">GF</span>
+            <span class="pairing">Pairing: 2021 Keller Riesling Trocken, Rheinhessen</span>
+          </div>
+        </div>
+
+        <!-- Starters Item 2 -->
+        <div class="menu-card" data-category="starters">
+          <div class="menu-card-header">
+            <div class="dish-title-group">
+              <h3 class="dish-name">Morel Velouté & Confit Duck Egg</h3>
+              <span class="dish-badge">Seasonal</span>
+            </div>
+            <span class="dish-price">$42</span>
+          </div>
+          <p class="dish-desc">
+            Wild spring morels simmered in roasted allium broth, slow-cooked heritage egg yolk, hazelnut brioche tuile, thyme cloud.
+          </p>
+          <div class="dish-meta">
+            <span class="tag">Vegetarian Avail.</span>
+            <span class="pairing">Pairing: 2019 Domaine Leflaive Puligny-Montrachet</span>
+          </div>
+        </div>
+
+        <!-- Mains Item 1 -->
+        <div class="menu-card" data-category="mains">
+          <div class="menu-card-header">
+            <div class="dish-title-group">
+              <h3 class="dish-name">Butter-Poached Brittany Blue Lobster</h3>
+              <span class="dish-badge">Masterpiece</span>
+            </div>
+            <span class="dish-price">$88</span>
+          </div>
+          <p class="dish-desc">
+            Slow-bathed in cultured brown butter, sweet baby leek fondue, saffron coral reduction, crisp coral tuile, coastal succulents.
+          </p>
+          <div class="dish-meta">
+            <span class="tag">GF</span>
+            <span class="pairing">Pairing: 2020 Meursault-Charmes Premier Cru</span>
+          </div>
+        </div>
+
+        <!-- Mains Item 2 -->
+        <div class="menu-card" data-category="mains">
+          <div class="menu-card-header">
+            <div class="dish-title-group">
+              <h3 class="dish-name">Dry-Aged Squab Pigeon in Two Acts</h3>
+            </div>
+            <span class="dish-price">$78</span>
+          </div>
+          <p class="dish-desc">
+            Act I: Smoked breast glazed in sour cherry reduction. Act II: Confit leg crispy pastilla with toasted pine nuts and bitter greens.
+          </p>
+          <div class="dish-meta">
+            <span class="tag">Signature</span>
+            <span class="pairing">Pairing: 2016 Bruno Giacosa Barolo Falletto</span>
+          </div>
+        </div>
+
+        <!-- Desserts Item 1 -->
+        <div class="menu-card" data-category="desserts">
+          <div class="menu-card-header">
+            <div class="dish-title-group">
+              <h3 class="dish-name">Valrhona Smoked Dark Chocolate Sphere</h3>
+            </div>
+            <span class="dish-price">$32</span>
+          </div>
+          <p class="dish-desc">
+            70% Guanaja chocolate infused with lapsang souchong smoke, gold leaf, salted miso caramel core, Tahitian vanilla bean gelato.
+          </p>
+          <div class="dish-meta">
+            <span class="tag">Vegetarian</span>
+            <span class="pairing">Pairing: 20-Year Blandy’s Malmsey Madeira</span>
+          </div>
+        </div>
+
+        <!-- Desserts Item 2 -->
+        <div class="menu-card" data-category="desserts">
+          <div class="menu-card-header">
+            <div class="dish-title-group">
+              <h3 class="dish-name">Yuzu Blossom & Basil Snow</h3>
+              <span class="dish-badge">Refreshing</span>
+            </div>
+            <span class="dish-price">$28</span>
+          </div>
+          <p class="dish-desc">
+            Yuzu curd tartlet, whipped elderflower chantilly, crystalized candied ginger, liquid nitrogen micro basil granite.
+          </p>
+          <div class="dish-meta">
+            <span class="tag">GF</span>
+            <span class="pairing">Pairing: 2017 Château d'Yquem Sauternes</span>
+          </div>
+        </div>
+
+        <!-- Cellar Item 1 -->
+        <div class="menu-card" data-category="cellar">
+          <div class="menu-card-header">
+            <div class="dish-title-group">
+              <h3 class="dish-name">Grand Sommelier Flight (7 Pours)</h3>
+              <span class="dish-badge">Curated</span>
+            </div>
+            <span class="dish-price">$165</span>
+          </div>
+          <p class="dish-desc">
+            Hand-selected grand crus and natural treasures paired dish-for-dish by Head Sommelier Éléonore Delacroix.
+          </p>
+          <div class="dish-meta">
+            <span class="tag">Vintage Reserve</span>
+            <span class="pairing">Cellar Selection: Burgundy, Piedmont, Wachau, Napa</span>
+          </div>
+        </div>
+
+        <!-- Cellar Item 2 -->
+        <div class="menu-card" data-category="cellar">
+          <div class="menu-card-header">
+            <div class="dish-title-group">
+              <h3 class="dish-name">The Aurelia Imperial Old Fashioned</h3>
+            </div>
+            <span class="dish-price">$36</span>
+          </div>
+          <p class="dish-desc">
+            Yamazaki 12-Year Whisky, artisanal house-crafted smoked fig bitters, Okinawa raw cane syrup, hand-carved crystal diamond ice.
+          </p>
+          <div class="dish-meta">
+            <span class="tag">Mixology</span>
+            <span class="pairing">Smoked tableside under bell jar with applewood bark</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="menu-footer-callout">
+        <div class="callout-inner">
+          <span class="callout-icon">&#10022;</span>
+          <p>Complete 9-Course Seasonal Journey: <strong>$225 per guest</strong> | Royal Cellar Pairing: <strong>+$165</strong></p>
+          <a href="#reservation" class="btn btn-primary btn-sm">Reserve Your Tasting Experience</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CHEF'S TABLE SPECIAL ================= -->
+  <section class="chef-special section" id="chef-special">
+    <div class="container">
+      <div class="special-showcase">
+        <div class="special-content">
+          <div class="section-tag gold">AN EXCLUSIVE THEATER OF FLAVORS</div>
+          <h2 class="special-title">The Master's Hearth Counter</h2>
+          <div class="gold-rule"></div>
+          <p class="special-description">
+            Restricted to just ten guests each evening. Sit shoulder-to-shoulder with Executive Chef Laurent Vance 
+            as he orchestrates an unscripted 12-course culinary performance directly before your eyes, cooked across glowing 
+            Japanese white charcoal embers.
+          </p>
+
+          <div class="special-features-list">
+            <div class="special-feature-item">
+              <span class="check-icon">&#10022;</span>
+              <div>
+                <strong>Unreleased Test Courses:</strong>
+                <span>First taste of upcoming seasonal movements not found on standard menus.</span>
+              </div>
+            </div>
+            <div class="special-feature-item">
+              <span class="check-icon">&#10022;</span>
+              <div>
+                <strong>Direct Storytelling:</strong>
+                <span>Every ingredient, forager origin story, and pairing unveiled personally by the chef.</span>
+              </div>
+            </div>
+            <div class="special-feature-item">
+              <span class="check-icon">&#10022;</span>
+              <div>
+                <strong>Cellar Library Access:</strong>
+                <span>Uncorking rare single-barrel and historic library vintage allocations.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="special-pricing-row">
+            <div class="price-box">
+              <span class="price-val">$345</span>
+              <span class="price-note">Per guest • Inclusive of 12 courses</span>
+            </div>
+            <a href="#reservation" class="btn btn-gold" onclick="selectExperience('chef-table')">Inquire for Counter Seat</a>
+          </div>
+        </div>
+
+        <div class="special-image-box">
+          <img 
+            src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" 
+            alt="Chef plating luxury Wagyu with black truffles" 
+            class="special-img"
+            loading="lazy"
+          />
+          <div class="special-floating-quote">
+            <p>"The finest dining table in the city is the one where you can feel the warmth of the flame."</p>
+            <span>— The Epicurean Gazette</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section class="gallery-section section" id="gallery">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">VISUAL CHRONICLES</span>
+        <h2 class="section-heading">Moments at Aurelia</h2>
+        <div class="gold-rule center"></div>
+        <p class="section-subtitle">
+          An intimate glimpse into our architectural ambiance, culinary craftsmanship, and cellar library.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Item 1 -->
+        <div class="gallery-item item-large" onclick="openLightbox('https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=1200&q=85', 'The Art of Plating by Chef Laurent')">
+          <img 
+            src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=700&q=80" 
+            alt="Chef plating seasonal masterpiece" 
+            loading="lazy"
+          />
+          <div class="gallery-overlay">
+            <span class="zoom-icon">&#10022;</span>
+            <span class="gallery-title">The Art of Plating</span>
+            <span class="gallery-sub">Culinary precision in the pass</span>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85', 'The Intimate Main Dining Salon')">
+          <img 
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" 
+            alt="Luxury restaurant warm lighting interior" 
+            loading="lazy"
+          />
+          <div class="gallery-overlay">
+            <span class="zoom-icon">&#10022;</span>
+            <span class="gallery-title">Main Dining Salon</span>
+            <span class="gallery-sub">Intimate bronze and velvet warmth</span>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=85', 'A5 Wagyu with Black Périgord Truffle')">
+          <img 
+            src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" 
+            alt="Prime cut beef with truffles" 
+            loading="lazy"
+          />
+          <div class="gallery-overlay">
+            <span class="zoom-icon">&#10022;</span>
+            <span class="gallery-title">A5 Wagyu & Winter Truffle</span>
+            <span class="gallery-sub">Charcoal grilled over binchōtan</span>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1200&q=85', 'The Subterranean Vault Cellar')">
+          <img 
+            src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=600&q=80" 
+            alt="Sommelier pouring vintage wine" 
+            loading="lazy"
+          />
+          <div class="gallery-overlay">
+            <span class="zoom-icon">&#10022;</span>
+            <span class="gallery-title">Subterranean Cellar</span>
+            <span class="gallery-sub">Curated biodynamic allocations</span>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=1200&q=85', 'Artisanal Dessert Confection')">
+          <img 
+            src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80" 
+            alt="Fine dining pastry creation" 
+            loading="lazy"
+          />
+          <div class="gallery-overlay">
+            <span class="zoom-icon">&#10022;</span>
+            <span class="gallery-title">Confectionery Poetry</span>
+            <span class="gallery-sub">Smoked cocoa & yuzu snow</span>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="gallery-item item-wide" onclick="openLightbox('https://images.unsplash.com/photo-1578474846511-04ba529f0b88?auto=format&fit=crop&w=1200&q=85', 'The Open Hearth Pass')">
+          <img 
+            src="https://images.unsplash.com/photo-1578474846511-04ba529f0b88?auto=format&fit=crop&w=900&q=80" 
+            alt="Kitchen team plating in evening glow" 
+            loading="lazy"
+          />
+          <div class="gallery-overlay">
+            <span class="zoom-icon">&#10022;</span>
+            <span class="gallery-title">The Pass in Motion</span>
+            <span class="gallery-sub">Flawless synchronization</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRESS & ACCOLADES ================= -->
+  <section class="press-section section">
+    <div class="container">
+      <div class="press-grid">
+        <div class="press-card">
+          <div class="press-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="press-quote">
+            "A breathtaking celebration of fire and precision. Aurelia redefines modern haute cuisine with fearless elegance."
+          </p>
+          <span class="press-source">THE MICHELIN GUIDE</span>
+        </div>
+        <div class="press-card featured">
+          <div class="press-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="press-quote">
+            "Laurent Vance produces dining that stays etched in memory long after the final glass of champagne is drained."
+          </p>
+          <span class="press-source">THE WORLD'S 50 BEST RESTAURANTS</span>
+        </div>
+        <div class="press-card">
+          <div class="press-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="press-quote">
+            "An unmatched wine cellar paired with culinary dishes executed to absolute, reverent perfection."
+          </p>
+          <span class="press-source">WINE SPECTATOR GRAND AWARD</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RESERVATIONS ================= -->
+  <section class="reservation-section section" id="reservation">
+    <div class="container">
+      <div class="reservation-card-wrapper">
+        <div class="reservation-header text-center">
+          <span class="section-tag gold">SECURE AN EVENING</span>
+          <h2 class="section-heading">Table Reservations</h2>
+          <div class="gold-rule center"></div>
+          <p class="section-subtitle">
+            We release reservations 30 days in advance. For parties larger than 6 or private cellar takeovers, 
+            please contact our concierge directly.
+          </p>
+        </div>
+
+        <form id="reservation-form" class="reservation-form" onsubmit="handleReservationSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-name">Guest Full Name *</label>
+              <input type="text" id="res-name" class="form-control" placeholder="Lord / Lady / Mr. / Ms." required />
+            </div>
+            <div class="form-group">
+              <label for="res-email">Email Address *</label>
+              <input type="email" id="res-email" class="form-control" placeholder="concierge@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="res-phone">Telephone *</label>
+              <input type="tel" id="res-phone" class="form-control" placeholder="+1 (555) 000-0000" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-date">Date of Visit *</label>
+              <input type="date" id="res-date" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="res-time">Seating Time *</label>
+              <select id="res-time" class="form-control" required>
+                <option value="" disabled selected>Select dining time</option>
+                <option value="17:30">17:30 — Early Twilight</option>
+                <option value="18:15">18:15 — First Prime Service</option>
+                <option value="19:00">19:00 — Prime Evening</option>
+                <option value="19:45">19:45 — Gala Evening</option>
+                <option value="20:30">20:30 — Late Reverie</option>
+                <option value="21:15">21:15 — Midnight Nocturne</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="res-guests">Number of Guests *</label>
+              <select id="res-guests" class="form-control" required>
+                <option value="1">1 Guest (Solo Gastronomy)</option>
+                <option value="2" selected>2 Guests (Intimate Table)</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests (Salon Table)</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests (Grand Banquette)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group full-width">
+              <label for="res-seating">Preferred Dining Setting</label>
+              <div class="radio-pill-group">
+                <label class="radio-pill">
+                  <input type="radio" name="seating-area" value="Main Salon" checked />
+                  <span>The Grand Dining Salon</span>
+                </label>
+                <label class="radio-pill">
+                  <input type="radio" name="seating-area" value="Chef Counter" id="radio-chef-table" />
+                  <span>The Master's Hearth Counter</span>
+                </label>
+                <label class="radio-pill">
+                  <input type="radio" name="seating-area" value="Wine Cellar" />
+                  <span>Private Subterranean Cellar</span>
+                </label>
+                <label class="radio-pill">
+                  <input type="radio" name="seating-area" value="Terrace" />
+                  <span>Heated Courtyard Veranda</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group full-width">
+              <label for="res-notes">Dietary Restrictions & Celebrations</label>
+              <textarea 
+                id="res-notes" 
+                class="form-control" 
+                rows="3" 
+                placeholder="Kindly note allergies, pescetarian/vegetarian preferences, or special milestones (Anniversary, Birthday, Business)."
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="form-submit text-center">
+            <button type="submit" class="btn btn-gold btn-lg">
+              <span>Confirm Reservation Request</span>
+              <span class="btn-arrow">&rarr;</span>
+            </button>
+            <p class="form-guarantee">
+              &#10022; Instant automated confirmation sent to your email. No cancellation penalty up to 48 hours prior.
+            </p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT & LOCATION ================= -->
+  <section class="contact-section section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">VISIT & CONTACT</span>
+          <h2 class="section-heading">An Evening of Distinction</h2>
+          <div class="gold-rule"></div>
+          <p class="body-text">
+            Tucked along the historic cobblestone enclave of the Arts District, Aurelia awaits 
+            with discreet valet service and a private courtyard entrance.
+          </p>
+
+          <div class="info-blocks">
+            <div class="info-item">
+              <span class="info-icon">📍</span>
+              <div>
+                <strong>Location</strong>
+                <p>428 Heritage Boulevard, Suite 100<br />Metropolis, NY 10014</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon">🕐</span>
+              <div>
+                <strong>Service Hours</strong>
+                <p>Tuesday – Sunday: 17:30 – 23:30<br />Monday: Closed for forage & cellar maintenance</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon">📞</span>
+              <div>
+                <strong>Inquiries & Private Events</strong>
+                <p>Tel: +1 (212) 890-4420<br />Email: concierge@aureliadining.com</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon">👔</span>
+              <div>
+                <strong>Attire Guidelines</strong>
+                <p>Elegant evening attire encouraged. Jackets preferred for gentlemen. Athletic wear is politely declined.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-interactive">
+          <div class="newsletter-box">
+            <div class="newsletter-icon">&#10022;</div>
+            <h3 class="newsletter-title">The Aurelia Gazette</h3>
+            <p class="newsletter-desc">
+              Subscribe to receive private invitations to rare vintage cellar uncorkings and seasonal menu unveilings.
+            </p>
+            <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+              <div class="newsletter-input-group">
+                <input type="email" id="newsletter-email" placeholder="Enter your email address" required />
+                <button type="submit" class="btn btn-gold btn-sm">Subscribe</button>
+              </div>
+              <span class="privacy-note">We respect your discretion. Unsubscribe at any moment.</span>
+            </form>
+          </div>
+
+          <div class="valet-badge-card">
+            <div class="badge-icon">🚗</div>
+            <div>
+              <strong>Complimentary Valet Parking</strong>
+              <p>Attendants stationed curbside upon arrival on Heritage Boulevard.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-mark">&#10022;</span>
+            <span class="logo-title">AURELIA</span>
+          </div>
+          <p class="footer-tagline">Fire-kissed seasonal gastronomy & rare cellar pairings.</p>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#welcome">Philosophy</a></li>
+            <li><a href="#menu">Seasonal Menu</a></li>
+            <li><a href="#chef-special">Chef's Hearth</a></li>
+            <li><a href="#gallery">Visual Gallery</a></li>
+            <li><a href="#reservation">Reservations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Private Occasions</h4>
+          <ul>
+            <li><a href="#contact">Private Cellar Room (Up to 14)</a></li>
+            <li><a href="#contact">Restaurant Buyouts</a></li>
+            <li><a href="#contact">Curated Gift Cards</a></li>
+            <li><a href="#contact">Press & Inquiries</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Follow Our Journey</h4>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Instagram">Instagram</a>
+            <a href="#" class="social-btn" aria-label="Michelin Guide">Michelin Guide</a>
+            <a href="#" class="social-btn" aria-label="Resy">Resy Select</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 AURELIA Fine Dining LLC. All Rights Reserved.</p>
+        <p class="credit">Crafted with devotion for connoisseurs of taste.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODALS & LIGHTBOX ================= -->
+
+  <!-- Lightbox Modal -->
+  <div class="modal lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-backdrop" onclick="closeLightbox()"></div>
+    <div class="lightbox-content">
+      <button class="modal-close" onclick="closeLightbox()" aria-label="Close modal">&times;</button>
+      <img src="" alt="" id="lightbox-img" />
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Reservation Confirmation Modal -->
+  <div class="modal confirmation-modal" id="confirmation-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-backdrop" onclick="closeReservationModal()"></div>
+    <div class="confirmation-content">
+      <div class="confirm-icon">&#10022;</div>
+      <h3 class="confirm-title">Reservation Confirmed</h3>
+      <p class="confirm-subtitle">We eagerly anticipate welcoming you to Aurelia.</p>
+      <div class="gold-rule center"></div>
+      
+      <div class="reservation-summary" id="reservation-summary-content">
+        <!-- Injected via JavaScript -->
+      </div>
+
+      <div class="confirm-actions">
+        <button class="btn btn-gold btn-sm" onclick="closeReservationModal()">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toast-notification"></div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
